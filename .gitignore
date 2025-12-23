@@ -1,0 +1,49 @@
+# Fichiers système
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Fichiers d'éditeurs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# Fichiers temporaires
+*.tmp
+*.temp
+*.log
+*.bak
+*.cache
+
+# Fichiers de build (si applicable)
+*.pdf
+*.epub
+*.mobi
+dist/
+build/
+out/
+
+# Fichiers sensibles
+.env
+.env.local
+*.key
+*.pem
+secrets/
+credentials/
+
+# Fichiers personnels
+*.local
+.notes
+todo.txt
+content.md
+
